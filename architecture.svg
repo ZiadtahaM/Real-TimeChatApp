@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 462" width="840" height="462">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+  <rect width="840" height="462" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5" />
+  <text x="35" y="42" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Real-TimeChatApp Architecture</text>
+  <text x="35" y="64" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#94a3b8">Event-Driven Multi-Room Chat Application</text>
+  <g transform="translate(35, 90)">
+    <rect width="770" height="70" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="4" height="70" rx="2" fill="url(#accentGrad)" />
+    <text x="18" y="40" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">Client Presentation</text>
+    <rect x="210.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="297.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Pug Template Views</text>
+    <rect x="394.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="481.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">CSS3 Layouts</text>
+    <rect x="578.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="665.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Client WebSocket Client</text>
+  </g>
+  <path d="M 420.0 163 L 420.0 175 M 416.0 171 L 420.0 175 L 424.0 171" stroke="#64748b" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(35, 178)">
+    <rect width="770" height="70" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="4" height="70" rx="2" fill="url(#accentGrad)" />
+    <text x="18" y="40" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">Real-Time Engine</text>
+    <rect x="210.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="297.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Socket.IO Server</text>
+    <rect x="394.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="481.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Multi-room Channels</text>
+    <rect x="578.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="665.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Event Broadcast Service</text>
+  </g>
+  <path d="M 420.0 251 L 420.0 263 M 416.0 259 L 420.0 263 L 424.0 259" stroke="#64748b" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(35, 266)">
+    <rect width="770" height="70" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="4" height="70" rx="2" fill="url(#accentGrad)" />
+    <text x="18" y="40" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">Application Core</text>
+    <rect x="210.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="297.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Express REST Handlers</text>
+    <rect x="394.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="481.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">JWT Auth Middleware</text>
+    <rect x="578.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="665.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">User Controllers</text>
+  </g>
+  <path d="M 420.0 339 L 420.0 351 M 416.0 347 L 420.0 351 L 424.0 347" stroke="#64748b" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(35, 354)">
+    <rect width="770" height="70" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="4" height="70" rx="2" fill="url(#accentGrad)" />
+    <text x="18" y="40" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">Persistence Layer</text>
+    <rect x="210.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="297.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">MongoDB Database</text>
+    <rect x="394.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="481.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Mongoose Schema Models</text>
+    <rect x="578.0" y="14" width="174.0" height="42" rx="6" fill="#0f172a" stroke="#475569" stroke-width="1" />
+    <text x="665.0" y="39" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#e2e8f0" text-anchor="middle">Message History Store</text>
+  </g>
+</svg>

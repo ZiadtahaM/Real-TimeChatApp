@@ -1,0 +1,9 @@
+{
+  "name": "real-time-chat-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd myapp && npm start",
+    "test": "cd myapp && npm test"
+  }
+}
