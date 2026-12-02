@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Real-TimeChatApp</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>Real-TimeChatApp</h1>
+<p class="desc">Multi-room real-time chat with login and saved history (Node.js, Express)</p>
+
+<article><h1>Real-TimeChatApp</h1>
+<p>Multi-room real-time chat application with live messaging, user authentication, and persistent chat history.</p>
+<h2>Tech Stack</h2>
+<ul>
+<li>Server: Node.js, Express</li>
+<li>Real-Time Communication: Socket.IO, WebSockets</li>
+<li>Database: MongoDB, Mongoose</li>
+<li>Authentication: JSON Web Tokens (JWT), bcrypt</li>
+<li>Views and Templates: Pug (Jade), CSS3, Vanilla JavaScript</li>
+</ul>
+<h2>Getting Started</h2>
+<h3>Prerequisites</h3>
+<ul>
+<li>Node.js 16 or higher</li>
+<li>MongoDB instance (local or remote)</li>
+</ul>
+<h3>Installation and Execution</h3>
+<ol>
+<li>
+<p>Navigate to the application directory:</p>
+<div class="highlight highlight-source-shell"><pre class="notranslate"><span class="pl-c1">cd</span> myapp</pre></div>
+</li>
+<li>
+<p>Install dependencies:</p>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm install</pre></div>
+</li>
+<li>
+<p>Configure environment variables in <code class="notranslate">config/db.js</code> and <code class="notranslate">config/jwt.js</code>.</p>
+</li>
+<li>
+<p>Start the application:</p>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm start</pre></div>
+<p>Open <code class="notranslate">http://localhost:3000</code> in your web browser.</p>
+</li>
+</ol>
+<h2>Architecture</h2>
+<p><a target="_blank" rel="noopener noreferrer" href="architecture.svg"><img src="architecture.svg" alt="Architecture Overview" style="max-width: 100%;"></a></p>
+<p>The application adopts the Model-View-Controller pattern built on Node.js and Express. WebSocket connections are managed by a Socket.IO server mounted on top of the native Node HTTP server, routing chat events and broadcast messages across specific rooms. User authentication is verified via JWT tokens in custom middleware, while Mongoose models define message schemas and user credentials in MongoDB.</p></article>
+<footer><a href="https://github.com/ZiadtahaM/Real-TimeChatApp">View on GitHub</a></footer>
+</main></body></html>
