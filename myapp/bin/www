@@ -7,6 +7,8 @@
 var appModule = require('../app');
 var app = appModule.app;
 var server = appModule.server;
+var http = require('http');
+var debug = require('debug')('myapp:server');
 
 /**
  * Get port from environment and store in Express.
@@ -19,7 +21,8 @@ app.set('port', port);
  * Create HTTP server.
  */
 
-var server = http.createServer(app);
+// Use the server exported by app.js so Socket.IO (attached there) serves the same port.
+server = server || http.createServer(app);
 
 /**
  * Listen on provided port, on all network interfaces.

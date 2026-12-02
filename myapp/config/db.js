@@ -12,7 +12,7 @@ const connectDB = async () => {
     // The first argument is the MongoDB connection URI. Here, 'mongodb://localhost:27017/realtimchatapp' specifies the protocol (mongodb),
     // the host (localhost), the port (27017), and the database name (realtimchatapp).
     // The options object { useNewUrlParser: true, useUnifiedTopology: true } is used to avoid deprecation warnings from the MongoDB driver.
-    await mongoose.connect('mongodb://localhost:27017/realtimchatapp', {
+    await mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/realtimchatapp', {
       useNewUrlParser: true,
       useUnifiedTopology: true,
     });

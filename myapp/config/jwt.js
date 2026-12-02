@@ -7,5 +7,5 @@ module.exports = {
   // It is crucial that this secret is kept confidential.
   // In a production environment, this secret should be stored securely, for example, in an environment variable,
   // and should be a long, complex, and random string to ensure the security of the tokens.
-  secret: 'your_jwt_secret'
+  secret: process.env.JWT_SECRET || 'your_jwt_secret'
 };
